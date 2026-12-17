@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.exe binary
+*.cmd -text
+windows/sample/Example.java -text

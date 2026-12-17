@@ -1,0 +1,5 @@
+.DS_Store
+/c/typo
+/windows/src/*.obj
+/windows/src/dictionary.inc
+/windows/src/typo.exe
