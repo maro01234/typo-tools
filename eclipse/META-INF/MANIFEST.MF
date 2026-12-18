@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Team Names
+Bundle-SymbolicName: lab.names;singleton:=true
+Bundle-Version: 1.0.0
+Bundle-Vendor: Hiroshi-Ando Creative Lab
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-ActivationPolicy: lazy
+Require-Bundle: org.eclipse.core.runtime,
+ org.eclipse.core.resources,
+ org.eclipse.jdt.core,
+ org.eclipse.ui,
+ org.eclipse.core.commands,
+ org.eclipse.jface,
+ org.eclipse.swt
+

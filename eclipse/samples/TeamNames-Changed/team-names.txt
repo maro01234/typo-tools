@@ -1,0 +1,11 @@
+# Team Names v1
+class example.DeliveryDemo
+class example.DeliveryDemo.Parcel
+enum example.DeliveryDemo.DeliveryStatus
+constant example.DeliveryDemo.DeliveryStatus#READY
+constant example.DeliveryDemo.DeliveryStatus#DELIVERED
+enum example.DeliveryDemo.Service
+constant example.DeliveryDemo.Service#STANDARD
+constant example.DeliveryDemo.Service#EXPRESS
+method example.DeliveryDemo#dispatch(String)
+method example.DeliveryDemo#main(String[])

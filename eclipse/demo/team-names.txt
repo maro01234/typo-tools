@@ -1,0 +1,7 @@
+# Team Names v1
+class example.Order
+enum example.Order.Status
+constant example.Order.Status#OPEN
+constant example.Order.Status#PAID
+method example.Order#submitOrder()
+method example.Order#cancel(int)

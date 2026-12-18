@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+ <extension point="org.eclipse.core.resources.markers" id="issue" name="Team Names">
+  <super type="org.eclipse.core.resources.problemmarker"/>
+  <persistent value="false"/>
+ </extension>
+ <extension point="org.eclipse.ui.startup"><startup class="lab.names.Startup"/></extension>
+ <extension point="org.eclipse.ui.commands">
+  <command id="lab.names.create" name="Create Name Spec..." defaultHandler="lab.names.Command"/>
+  <command id="lab.names.check" name="Check Names" defaultHandler="lab.names.Command"/>
+  <command id="lab.names.export" name="Export Findings..." defaultHandler="lab.names.Command"/>
+ </extension>
+ <extension point="org.eclipse.ui.menus">
+  <menuContribution locationURI="menu:org.eclipse.ui.main.menu?after=additions">
+   <menu id="lab.names.menu" label="Team Names">
+    <command commandId="lab.names.create" style="push"/>
+    <command commandId="lab.names.check" style="push"/>
+    <command commandId="lab.names.export" style="push"/>
+   </menu>
+  </menuContribution>
+ </extension>
+</plugin>
