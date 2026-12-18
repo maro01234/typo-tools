@@ -1,13 +1,6 @@
 # typo-tools
 
-## Team Names 1.0.0 · Eclipse プラグイン
-
-[導入手順とソースコード](eclipse/) · [JAR・サンプルのダウンロード](https://github.com/maro01234/typo-tools/releases/tag/team-names-v1.0.0)
-
-Java の宣言をチームで承認した `team-names.txt` と照合します。
-たとえば `dispatch(String)` を `send(String)` に変えると、コンパイルが通っても
-Java 側に「仕様外」、仕様書側に「未検出」の警告が出ます。
-保存後の自動検査と TSV 出力に対応しています。プラグインは辞書を使わず、[MIT](eclipse/LICENSE) で配布しています。
+[Team Names（Eclipseプラグイン）は独立したリポジトリへ移動しました。](https://github.com/maro01234/team-names)
 
 ## 英語のタイポを検出するコマンド
 
