@@ -1,7 +1,5 @@
 # typo-tools
 
-[Team Names（Eclipseプラグイン）は独立したリポジトリへ移動しました。](https://github.com/maro01234/team-names)
-
 ## 英語のタイポを検出するコマンド
 
 Javaのクラス名・変数名・コメントなどに含まれる英語のタイポを探す4種類のコマンドです。
